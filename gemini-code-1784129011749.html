@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <!-- PWA 全螢幕設定 (讓網頁看起來像原生 App) -->
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="日常小幫手">
+    <title>日常小幫手</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 頂部大時間與吃藥提醒 -->
+    <div class="header">
+        <div id="current-time" class="big-time">12:00</div>
+        <div id="alert-box" class="alert-box">載入中...</div>
+    </div>
+
+    <!-- 核心功能：一鍵聯絡家人 (超大按鈕) -->
+    <div class="button-grid">
+        <!-- 替換 886912345678 為家人的電話 (WhatsApp 需要國碼) -->
+        <a href="https://wa.me/886912345678" class="btn btn-whatsapp" target="_blank">
+            💬 找女兒 (傳訊息)
+        </a>
+        
+        <!-- 傳入家人的 Apple ID 或手機號碼來進行 FaceTime -->
+        <a href="facetime://daughter@email.com" class="btn btn-facetime">
+            📞 視訊電話 (FaceTime)
+        </a>
+    </div>
+
+    <!-- 狀態欄：Always-On 狀態與防呆提醒 -->
+    <div class="footer">
+        <span id="wake-lock-status">螢幕常亮：啟動中...</span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
